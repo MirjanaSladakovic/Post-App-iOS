@@ -32,8 +32,8 @@
 		FBC71C1E2E7E1A2D00B13C49 = {
 			isa = PBXGroup;
 			children = (
-				FBC71C292E7E1A2D00B13C49 /* Posts App */,
 				FBC71C282E7E1A2D00B13C49 /* Products */,
+				FBC71C292E7E1A2D00B13C49 /* Posts App */,
 			);
 			sourceTree = "<group>";
 		};
